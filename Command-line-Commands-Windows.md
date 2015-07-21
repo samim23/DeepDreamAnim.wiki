@@ -18,7 +18,7 @@
 
 -s      Stepsize      Default 1.5  
 
-b      Blend         Default 0.5  
+-b      Blend         Default 0.5  
 
 -l      Layers        default inception_4c/ouput  
 
