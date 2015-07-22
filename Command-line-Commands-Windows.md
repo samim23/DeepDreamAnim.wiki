@@ -38,3 +38,11 @@ C:\deepdream>python dreamer.py -i C:\myvid.mp4 -o C:\deepdream\frames_out -e 1 &
 -e      Extract       extracts frames from a video  
 
 -c      Create        creates a video from the frames  
+
+-g      Guide         Guided dream image input  
+
+-flow   Optical Flow    1 or 0  
+
+-gpu    Toggle G/CPU    0 runs with gpu  
+
+-f      Framerate      Frame rate at which to stich the frames together after the dreaming is complete.
