@@ -10,6 +10,9 @@ In order to run deep dream animator you will need to:
 
 2. You will also need to install ffmpeg, and then add ffmpeg to the path variable. This is not included in the above links as the ipython notebook does not break up videos into frames.
 
+
+For optical flow, once all the above dependencies are installed, from Start>Anaconda>64bit>Anaconda Command Prompt run the following command: conda install -c https://conda.binstar.org/menpo opencv
+
 NOTE:
 
 If you try to run the dreamer.py using C:\deepdream\DreamAnim> python dreamer.py **--inputs** you will fail. 
